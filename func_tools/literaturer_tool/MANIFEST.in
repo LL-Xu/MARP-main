@@ -1,0 +1,6 @@
+include README.md
+include LICENSE
+include keywords_prompts.yaml
+include requirements.txt
+recursive-include crawler/config *.yaml *.json
+recursive-include crawler *.py
